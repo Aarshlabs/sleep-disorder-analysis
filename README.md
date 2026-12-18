@@ -41,13 +41,8 @@ Open the report in **Power BI Desktop**:
 
 ![Dashboard Page 3](screenshots/_Dashboard_Page_3.png)
 
-## 🤝 Collaboration & Attribution
-This is a portfolio copy of a collaborative project by **Aarsh Shrivas** and **Ganesh Kurup**.
+## 📚 Project Reference
+This portfolio version is based on a collaborative project. The original project repository is available [here](https://github.com/ganeshkurup19/sleep-disorder-analysis).
 
-Original project repository: [ganeshkurup19/sleep-disorder-analysis](https://github.com/ganeshkurup19/sleep-disorder-analysis)
-
-The original repository is maintained separately and remains unchanged. Please retain the collaboration credit when reusing or adapting this project.
-
-## 👤 Contributors
-- **Aarsh Shrivas** — [GitHub](https://github.com/Aarshlabs)
-- **Ganesh Kurup** — [GitHub](https://github.com/ganeshkurup19)
+## 👤 Author
+**Aarsh Shrivas** — [GitHub](https://github.com/Aarshlabs)
